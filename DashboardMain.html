@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dashboard</title>
+    <title>Document</title>
     <link rel="stylesheet" href="./css/main.css" />
     <link rel="stylesheet" href="./css/media.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -13,19 +13,17 @@
       rel="stylesheet"
     />
   </head>
-  <body>
-    <header></header>
 
+  <body>
     <aside>
       <div class="logo">
         <img src="./svg/logo.svg" alt="#" />
         <span>REDON</span>
       </div>
-
       <ul class="navgation_sidbar">
         <li>
           <a href="#" class="active_link_sidbar">
-            <img src="./svg/Overview.svg" alt="#" />
+            <img src="./svg/Overview.svg" alt="" />
             <span>Overview</span>
           </a>
         </li>
@@ -60,19 +58,18 @@
           </a>
         </li>
         <li>
-          <a href="#">
+          <a href="">
             <img src="./svg/Setting.svg" alt="#" />
             <span>Setting</span>
           </a>
         </li>
         <li>
-          <a href="#">
+          <a href="">
             <img src="./svg/Logout.svg" alt="#" />
             <span>Logout</span>
           </a>
         </li>
       </ul>
-
       <div class="toggle_darkmode">
         <button class="active_darkmode">
           <img src="./svg/Light.svg" alt="#" />
@@ -85,8 +82,41 @@
       </div>
     </aside>
 
+    <header>
+      <div class="title_header">
+        <h5>Dashboard</h5>
+      </div>
+      <form action="" class="search_box_header">
+        <input type="text" placeholder="Search..." />
+        <button>
+          <img src="./svg/Search.svg" alt="#" />
+        </button>
+      </form>
+      <div class="user_action">
+        <div class="message_user">
+          <button>
+            <img src="./svg/Notification.svg" alt="#" />
+          </button>
+          <ul hidden>
+            list message
+          </ul>
+        </div>
+        <div class="user_info">
+          <div class="img_user_info">
+            <img src="img/Photo.png" alt="" />
+          </div>
+          <div class="full_name_user">
+            <span>Esther Howard</span>
+            <span>
+              <img src="./svg/arrow-down.svg" alt="#" />
+            </span>
+          </div>
+        </div>
+      </div>
+    </header>
+
     <main></main>
 
-    <script src="./js/main.js"></script>
+    <script src="js/main.js"></script>
   </body>
 </html>
