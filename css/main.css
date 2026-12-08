@@ -19,6 +19,7 @@ body {
   --color_White: #fff;
   --color_black: #1a2029;
   --color_gray: #14161d;
+  --color_gray-300: #d1d5db;
   --color_light_gray: #f8f8f8;
   --color_dark_gray: #31353f;
   --color_blue: #3a6ff8;
@@ -48,6 +49,7 @@ header {
   align-items: center;
   justify-content: space-between;
   padding: 20px;
+  gap: 10px;
 }
 
 aside {
@@ -192,4 +194,35 @@ header .user_info .full_name_user {
 header .user_info .full_name_user span:last-child {
   position: relative;
   top: 5px;
+}
+
+.burger_menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  border-radius: 12px;
+  border: 2px solid var(--color_gray-300);
+}
+
+.search_box_main {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.search_box_main form {
+  width: 90%;
+}
+
+.d_black {
+  display: block !important;
+}
+
+.bg_cover {
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  background-color: rgba(0, 0, 0, 0.1);
+  display: none;
 }
