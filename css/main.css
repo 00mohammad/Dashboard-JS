@@ -25,6 +25,7 @@ body {
   --color_blue: #3a6ff8;
   --color_green: #1ecb4f;
   --color_light_red: #f46d22;
+  --color_353e4d: #353e4d;
 }
 
 /* colors dark */
@@ -251,6 +252,11 @@ header .user_info .full_name_user {
   display: none;
 }
 
+.container_main {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
 .headet_left_content_main span {
   color: var(--color_black);
   font-size: 16px;
@@ -269,4 +275,101 @@ header .user_info .full_name_user {
   color: var(--color_gray);
   font-size: 32px;
   font-weight: 600;
+}
+
+.chart_bitcoin {
+  margin-top: 1.8rem;
+  padding: 32px 30px;
+  border-radius: 20px;
+}
+
+.row_chart_bitcoin {
+  display: flex;
+  justify-content: space-between;
+}
+
+.chart_bitcoin h5 {
+  color: var(--color_gray);
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.filter_chart_bitcoin {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.filter_chart_bitcoin .dropdwon_fliter,
+.filter_chart_bitcoin .modal_filter {
+  height: 32px;
+  border-radius: 5px;
+  border: 1px solid var(--color_dark_gray);
+}
+
+.filter_chart_bitcoin .dropdwon_fliter {
+  height: 32px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 5px;
+}
+
+.filter_chart_bitcoin .dropdwon_fliterc span {
+  color: var(--color_black);
+  font-size: 10px;
+  font-weight: 700;
+  opacity: 0.6;
+}
+
+.filter_chart_bitcoin .modal_filter {
+  padding: 7px;
+}
+
+.row_bitcoin_btc {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 27px;
+}
+
+.filter_btc > div {
+  display: flex;
+  align-items: center;
+  margin-bottom: 11px;
+}
+
+.filter_btc > div h5 {
+  color: var(--color_black);
+  opacity: 0.6;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.filter_btc > samp {
+  color: var(--color_black);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.filter_btc_page button {
+  border-radius: 15px;
+  padding: 0 15px;
+  height: 22px;
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--color_353e4d);
+  background: transparent;
+  border: 1px solid var(--color_dark_gray);
+}
+
+.filter_btc_page .active_btn {
+  background-color: var(--color_blue);
+  color: var(--color_black);
+  border: none;
+}
+
+#chart {
+  max-width: 650px;
+  margin: 35px auto;
 }
