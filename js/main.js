@@ -1,98 +1,85 @@
-// ===============================
-// Mobile Sidebar
-// ===============================
+let burger_menu = document.querySelector(".burger_menu");
+let sidbar = document.querySelector("aside");
+let bg_cover = document.querySelector(".bg_cover");
 
-let burgerMenu = document.querySelector(".burger_menu");
-let sidebar = document.querySelector("aside");
-let bgCover = document.querySelector(".bg_cover");
-
-burgerMenu.addEventListener("click", () => {
-  sidebar.classList.add("d_block");
-  bgCover.classList.add("d_block");
+burger_menu.addEventListener("click", (e) => {
+  console.log("click");
+  sidbar.classList.add("d_block");
+  bg_cover.classList.add("d_block");
+});
+bg_cover.addEventListener("click", (e) => {
+  console.log("click");
+  sidbar.classList.remove("d_block");
+  bg_cover.classList.remove("d_block");
 });
 
-bgCover.addEventListener("click", () => {
-  sidebar.classList.remove("d_block");
-  bgCover.classList.remove("d_block");
-});
-
-// ===============================
-// ApexCharts
-// ===============================
-
-let options = {
+var options = {
   chart: {
     type: "area",
     fontFamily: "Raleway",
     height: 350,
   },
-
   series: [
     {
       name: "فروش",
       data: [30, 40, 35, 50, 49, 60, 70, 91, 125, 12, 14, 15],
     },
   ],
-
   xaxis: {
     categories: [
-      1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002,
+      1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2001,
     ],
-
     axisBorder: {
       show: true,
       color: "#31353F",
       height: 1,
       width: "100%",
+      offsetX: 0,
+      offsetY: 0,
     },
-
     axisTicks: {
       show: false,
     },
   },
-
   dataLabels: {
     enabled: false,
   },
-
   colors: ["#3A6FF8"],
-
   fill: {
     colors: ["#3A6FF8"],
-    type: "gradient",
 
+    type: "gradient",
     gradient: {
       shadeIntensity: 1,
-      opacityFrom: 0.5,
-      opacityTo: 0.05,
+      opacityFrom: 0.1,
+      opacityTo: 0.9,
       stops: [0, 100],
     },
   },
 };
 
-let chartElement = document.querySelector("#chart_bitcoin_btc");
-
-let chart = new ApexCharts(chartElement, options);
+var chart = new ApexCharts(
+  document.querySelector("#chart_bitcoin_btc"),
+  options,
+);
 
 chart.render();
 
-// ===============================
-// Chart Filter
-// ===============================
+let btnSeconde = document.querySelector("#seconde_btn");
+let btnOne = document.querySelector("#one_btn");
 
-let oneMonth = document.querySelector("#seconde_btn");
-let oneBtn = document.querySelector("#one_btn");
-
-oneMonth.addEventListener("click", () => {
+btnSeconde.addEventListener("click", function (e) {
+  console.log("click");
   chart.updateSeries([
     {
-      name: "فروش",
+      name: "test",
       data: [740, 460, 35, 50, 49, 60, 70, 91, 125, 12, 14, 15],
     },
   ]);
 });
 
-oneBtn.addEventListener("click", () => {
+btnOne.addEventListener("click", function (e) {
+  console.log("click");
   chart.updateSeries([
     {
       name: "فروش",
