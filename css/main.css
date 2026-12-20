@@ -457,10 +457,6 @@ header .user_info .full_name_user {
   background-color: var(--color_light_gray);
   padding: 8px;
   border-radius: 8px;
-  -webkit-border-radius: 8px;
-  -moz-border-radius: 8px;
-  -ms-border-radius: 8px;
-  -o-border-radius: 8px;
 }
 
 .filter_buy_bitcoin {
@@ -471,10 +467,6 @@ header .user_info .full_name_user {
   align-items: center;
   gap: 10px;
   border-radius: 7px;
-  -webkit-border-radius: 7px;
-  -moz-border-radius: 7px;
-  -ms-border-radius: 7px;
-  -o-border-radius: 7px;
 }
 
 .filter_buy_bitcoin .icon_filter {
@@ -609,4 +601,8 @@ header .user_info .full_name_user {
 
 .color_F46D22 {
   color: var(--color_light_red);
+}
+
+.section_portfolie {
+  margin-top: 30px;
 }
