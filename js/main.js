@@ -1,6 +1,8 @@
 let burger_menu = document.querySelector(".burger_menu");
 let sidbar = document.querySelector("aside");
 let bg_cover = document.querySelector(".bg_cover");
+let btn_notification = document.querySelector("#btn_notification");
+let list_notification = document.querySelector("#list_notification");
 
 burger_menu.addEventListener("click", (e) => {
   console.log("click");
@@ -13,6 +15,9 @@ bg_cover.addEventListener("click", (e) => {
   bg_cover.classList.remove("d_block");
 });
 
+btn_notification.addEventListener("click", (event) => {
+  console.log(event);
+});
 var options = {
   chart: {
     type: "area",

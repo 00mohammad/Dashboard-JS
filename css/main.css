@@ -650,3 +650,20 @@ header .user_info .full_name_user {
 .align_items_end {
   align-items: end;
 }
+
+.message_list_user {
+  width: 150px;
+  z-index: 100;
+  position: absolute;
+  right: 185px;
+  border-radius: 10px;
+  box-shadow: 0px 0px 20px 0px rgba(218, 188, 255, 0.2);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: all ease-in-out 250ms;
+}
+
+.message_list_user li {
+  padding: 10px;
+}
