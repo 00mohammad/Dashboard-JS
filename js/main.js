@@ -15,9 +15,10 @@ bg_cover.addEventListener("click", (e) => {
   bg_cover.classList.remove("d_block");
 });
 
-btn_notification.addEventListener("click", (event) => {
-  console.log(event);
+btn_notification.addEventListener("click", () => {
+  list_notification.classList.toggle("active_notif");
 });
+
 var options = {
   chart: {
     type: "area",

@@ -664,6 +664,12 @@ header .user_info .full_name_user {
   transition: all ease-in-out 250ms;
 }
 
+.message_list_user.active_notif {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: visible;
+}
+
 .message_list_user li {
   padding: 10px;
 }
