@@ -1,6 +1,8 @@
 let burger_menu = document.querySelector(".burger_menu");
 let sidbar = document.querySelector("aside");
 let bg_cover = document.querySelector(".bg_cover");
+let full_name_user = document.querySelector(".full_name_user");
+let list_account_user = document.querySelector(".list_account_user");
 let btn_notification = document.querySelector("#btn_notification");
 let list_notification = document.querySelector("#list_notification");
 
@@ -17,6 +19,10 @@ bg_cover.addEventListener("click", (e) => {
 
 btn_notification.addEventListener("click", () => {
   list_notification.classList.toggle("active_notif");
+});
+
+full_name_user.addEventListener("click", () => {
+  list_account_user.classList.toggle("active_account");
 });
 
 var options = {

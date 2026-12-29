@@ -29,6 +29,7 @@ body {
   --color_353E4D: #353e4d;
   --color_F5B300: #f5b300;
   --color_1E2A41: #1e2a41;
+  --color_b6bfc8: #b6bfc8;
 }
 
 /* colors dark */
@@ -672,4 +673,80 @@ header .user_info .full_name_user {
 
 .message_list_user li {
   padding: 10px;
+}
+
+.list_account_user {
+  position: absolute;
+  z-index: 100;
+  top: 95px;
+  right: 15px;
+  box-shadow: 0 2px 3px 0 rgba(0, 0, 0, 0.25);
+  border-radius: 13px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: all ease-in-out 250ms;
+}
+
+.list_account_user.active_account {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: visible;
+}
+
+.search_user {
+  position: relative;
+  height: 50px;
+  padding: 10px 20px;
+  border-bottom: 1px solid var(--color_light_gray);
+}
+
+.search_user input {
+  height: 100%;
+  width: 100%;
+  padding-left: 15px;
+  font-size: 17px;
+  font-weight: 400;
+  color: var(--color_B6BFC8);
+}
+
+.search_user input,
+.search_user button {
+  border: none;
+  background-color: transparent;
+}
+
+.search_user button {
+  position: absolute;
+  left: 6px;
+}
+
+.account_user {
+  padding: 10px 20px;
+}
+
+.account_user,
+.info_user_account {
+  gap: 10px;
+}
+
+.info_user_account img,
+.img_user_info img {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 100%;
+}
+
+.account_text_user h6 {
+  color: var(--color_gray);
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.account_text_user span {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color_black);
+  opacity: 0.6;
 }

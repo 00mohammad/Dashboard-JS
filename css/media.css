@@ -11,7 +11,7 @@
   aside,
   .title_header,
   header .search_box_header,
-  .full_name_user {
+  .full_name_user span:first-child {
     display: none;
   }
 
